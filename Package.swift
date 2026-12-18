@@ -15,7 +15,7 @@ let package = Package(
         .package(
             name: "TwilioTwilsockLib",
             url: "https://github.com/twilio/twilsock-ios",
-            .upToNextMajor(from: "3.0.3"))
+            .upToNextMajor(from: "3.0.4"))
     ],
     targets: [
         .target(
@@ -28,8 +28,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TwilioConversationsClient",
-            url: "https://github.com/twilio/conversations-ios/releases/download/v4.0.10/twilio-conversations-ios-4.0.10.zip",
-            checksum: "4f559d2421c06eae7c7eada39df2628847b57de31e277acceb9a78e7c0331a39"
+            url: "https://github.com/twilio/conversations-ios/releases/download/v4.0.11/twilio-conversations-ios-4.0.11.zip",
+            checksum: "baef4d3a004e0262c51503d46dade9727f1d63322065c4adeeb6ed7e472e9f15"
         ),
     ]
 )
